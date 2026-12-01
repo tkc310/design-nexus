@@ -1,11 +1,11 @@
 # T07. 「情報としてのモーション」と CSS ネイティブの動き
 
-[索引](../index.md) · [2026-10 のスナップショット](../monthly/2026-10.md)
+[索引](../index.md) · [2026-10 のスナップショット](../monthly/2026-10.md) · [2026-11 のスナップショット](../monthly/2026-11.md)
 
 - **ID**: T07
 - **タグ**: #motion #interaction #expression
 - **概要**: 装飾としてのスクロールアニメから、状態変化を伝える機能としてのモーションへ移っている。実装も JS ライブラリから CSS ネイティブへ寄っている。
-- **特徴・適用方法**: scroll-driven animations（`animation-timeline`、`view-timeline`）、View Transitions（クロスドキュメントを含む）、anchor positioning はいずれも Interop 2026 の対象。アニメーションでは width、height、left ではなく transform を動かす（レイアウト計算を避けて、カクつきを防ぐ）。エージェントは CSS で書けるものまで JS で書きがちなので、明示的に指示する。配布側では、View Transitions の見本を「エージェントにコピーする」形で出す投稿が出ている。本文から確認できるのは、遷移のセットとエージェント向けコピーがあることまで。anchor positioning は、実装側で回避策が多い、という 10 月の作業報告がある。仕様が Interop の対象であることと、今日の実装が楽であることは別である。
+- **特徴・適用方法**: scroll-driven animations（`animation-timeline`、`view-timeline`）、View Transitions（クロスドキュメントを含む）、anchor positioning はいずれも Interop 2026 の対象。アニメーションでは width、height、left ではなく transform を動かす（レイアウト計算を避けて、カクつきを防ぐ）。エージェントは CSS で書けるものまで JS で書きがちなので、明示的に指示する。配布側では、View Transitions の見本を「エージェントにコピーする」形で出す投稿が出ている。本文から確認できるのは、遷移のセットとエージェント向けコピーがあることまで。anchor positioning は、実装側で回避策が多い、という 10 月の作業報告がある。仕様が Interop の対象であることと、今日の実装が楽であることは別である。2026-11-10、Figma Motion は、スタイルのプレビュー、物理ベースのスプリング（iOS と web は stiffness、damping、mass。Android は stiffness と damping ratio。長さは値から決まる）、Lottie 書き出し前のプレビューを足した、とリリースノートが書く。ヘルプは物理スプリングの意味を説明している。これは制作ツールの更新で、scroll-driven animations や View Transitions の新しい仕様ではない。
 - **向く場面**: カルーセル、ページ遷移、ローディング、操作のフィードバック。
 - **避ける場面**: `prefers-reduced-motion` に対応していないとき。意味のない「ふわっと出る」演出。
 - **代表例**: scroll-driven animations、View Transitions、anchor positioning（いずれも Interop 2026）。個別のプロダクト名はソースにありません。
@@ -19,6 +19,9 @@
   - [X: @bug_d3v 2026-09-29](https://x.com/bug_d3v/status/2104862326859985005) L8
   - [Interop 2026](https://web.dev/blog/interop-2026)
   - [Kairo の 2026 トレンドレポート（Trend 3: Motion as Information）](https://www.kairocreations.com/kairo-tools/articles/2026-web-design-trends-report)
+  - [X: @figma 2026-11-11](https://x.com/figma/status/2120200083992105008) L356 / V30,376 / RT29 / BM116（2026-12-01 10:08 JST 頃）。Figma Motion の更新、という公式投稿。
+  - [Figma release notes（2026-11-10）](https://www.figma.com/release-notes/)
+  - [イージングのヘルプ（物理スプリング）](https://help.figma.com/hc/en-us/articles/41414048690839-Adjust-an-animation-s-easing)
 - **トレンド時期**: 2026 通年
 - **確度**: 高
 
@@ -28,3 +31,4 @@
 
 - 2026-10: 初収録。2026 通年とあるので、状態は steady。確度は高。
 - 2026-10（記録 2026-11-01）: 前の値（2026-10-31 12:45 JST 頃）は @jakubkrehel L983 / V45,551。いいねは 983 から 981。View Transitions の見本と、anchor positioning の実装負担を追加。急増とは書けないので状態は steady のまま、確度は高のまま。
+- 2026-11（記録 2026-12-01）: Figma Motion の物理スプリングと Lottie のプレビューを追加した。CSS ネイティブの新しい仕様ではない。状態は steady のまま、確度は高のまま。

@@ -1,6 +1,6 @@
 # T02. DESIGN.md／エージェントが読めるデザインシステム
 
-[索引](../index.md) · [2026-10 のスナップショット](../monthly/2026-10.md)
+[索引](../index.md) · [2026-10 のスナップショット](../monthly/2026-10.md) · [2026-11 のスナップショット](../monthly/2026-11.md)
 
 - **ID**: T02
 - **タグ**: #system #ai-agent #workflow
@@ -11,6 +11,8 @@
   - 進め方は、まず準拠を固めることです。目に見える判断はすべてトークンまで遡れるようにし、未定義の値は却下する。taste はそのあとで加える。
   - 生成物にパレット外の色が混ざっていないかを機械的にチェックする。Stitch で 47 色が追加された事例が報告されている。
   - 2026-10-15、Figma は公開ライブラリへ Guidelines（オープンベータ、有料プラン）を足し、GitHub リポジトリか npm パッケージから code sources（クローズドベータ、有料プラン）を読み込ませると発表した。エージェントが既存の規約と実装を参照するための公式の入れ物。デザインシステム全体を 1 か所で管理する画面はプレビュー。
+  - 2026-11 の X では、有名サイトの DESIGN.md を 1,000 件以上集めたフォルダが紹介された。入力のメモは、投稿者が本人の作ではないと書いている、と言う。件数と中身は未確認。
+  - Meta の Astryx は、公式ブログが 2026-06-18 の公開と書いている。11-09 の投稿は、その再流通である。公式は、React 19 と StyleX、ベータ、150 以上のコンポーネント、MIT、社内で 13,000 以上のアプリ、と書く。11 月の投稿の「13,000 以上」はこの記述と一致する。CLI は `AGENTS.md` を書き、コマンドを実行できないエージェント向けに MCP も出す、と公式ドキュメントが書く。DESIGN.md そのものではなく、エージェントが同じ資料で組むデザインシステムなので、この項目に置く。新しい ID にはしない。
 - **向く場面**: 複数のエージェントやツールでブランドの一貫性を保ちたいとき。既存のデザインシステムを AI に使わせたいとき。
 - **避ける場面**: 探索段階で方向がまだ決まっていないとき（DESIGN.md が早すぎる固定化になる）。他社ブランドの DESIGN.md をそのまま流用すること（模倣になり、商標の問題もある）。
 - **代表例**: google-labs-code/design.md（★28,667）、VoltAgent/awesome-design-md（★124,721）、shadcn/ui skills の DESIGN.md 対応、Figma Guidelines と Code Sources。スターは 2026-10-31 12:45 JST 頃。
@@ -25,7 +27,12 @@
   - [X: @shaderdotmd 2026-10-28](https://x.com/shaderdotmd/status/2115455547357204734) L1
   - [Google の記事（2026-04-21）](https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-design-md/)
   - [google-labs-code/design.md](https://github.com/google-labs-code/design.md)
-- **トレンド時期**: 2026-04 に仕様公開。2026-08〜10 にツールと周辺サービスが急増。
+  - [X: @northspainn 2026-11-23](https://x.com/northspainn/status/2124571775342350832) L1,284 / V68,629 / RT68 / BM2,160（2026-12-01 10:08 JST 頃）。スペイン語。1,000 件以上の DESIGN.md。入力のメモは、本人の作ではない、と言う。中身は未確認。参照を渡す側は [T05](T05-reference-driven.md)。
+  - [X: @codex_lab_ 2026-11-09](https://x.com/codex_lab_/status/2119762819558392150) L646 / V59,248 / RT43 / BM889（2026-12-01 10:08 JST 頃）。Astryx をその時点の公開のように書いている。公開日は公式ブログが 2026-06-18。
+  - [Astryx の紹介（2026-06-18）](https://astryx.atmeta.com/blog/introducing-astryx)
+  - [Astryx をエージェントで使う](https://astryx.atmeta.com/docs/working-with-ai)
+  - [meta/astryx](https://github.com/meta/astryx)
+- **トレンド時期**: 2026-04 に DESIGN.md の仕様公開。2026-06-18 に Astryx 公開。2026-08〜11 に紹介が続いている。
 - **確度**: 高
 
 - **状態**: rising
@@ -34,3 +41,4 @@
 
 - 2026-10: 初収録。本文は 2026-08〜10 の普及と書いているので、状態は rising。確度は高。
 - 2026-10（記録 2026-11-01）: 反応数を更新。前の値（2026-10-31 12:45 JST 頃）は @shadcn L4,115 / V242,051、@RoundtableSpace L248 / V51,183。いいねはほぼ動いていない（@shadcn は 4,115 から 4,112）。日本語・スペイン語の紹介と、Figma Guidelines / code sources の公式発表を追加。2,000 件と NestUI の中身は未確認。状態は rising のまま、確度は高のまま。
+- 2026-11（記録 2026-12-01）: DESIGN.md を 1,000 件以上集めた、という投稿を追加。中身は未確認。Astryx は 2026-06-18 の公開で、11 月の投稿は再流通。13,000 以上は公式と一致し、AGENTS.md と MCP は公式ドキュメントで確認した。新しい ID にはしていない。状態は rising のまま、確度は高のまま。

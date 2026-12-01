@@ -49,9 +49,9 @@ index.md の「状態」は、その月の本文から付けたラベルです�
 
 ## 月次の更新
 
-手順の全体は [COLLECTING.md](COLLECTING.md) です。月が変わると `monthly/YYYY-MM.md` を 1 枚足し、latest.md をその月の要約に差し替え、index.md の行を更新します。新しい手法は新しい ID です。次の空きは **T19** です。既存の ID は変えません。
+手順の全体は [COLLECTING.md](COLLECTING.md) です。月が変わると `monthly/YYYY-MM.md` を 1 枚足し、latest.md をその月の要約に差し替え、index.md の行を更新します。新しい手法は新しい ID です。次の空きは **T20** です。既存の ID は変えません。
 
-2026-10 の収集範囲、検証方法、見送りと保留は [monthly/2026-10.md](monthly/2026-10.md) です。
+2026-10 の収集範囲、検証方法、見送りと保留は [monthly/2026-10.md](monthly/2026-10.md)、2026-11 は [monthly/2026-11.md](monthly/2026-11.md) です。2026-11 の X の反応数は 2026-12-01 10:08 JST 頃です。
 
 ## インストール後の場所
 
