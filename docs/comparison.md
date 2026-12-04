@@ -88,7 +88,7 @@ Qiita の「Claude Codeの役に立つフロントデザインのskills10選」(
 
 ## 参考(未比較)
 
-X で紹介されていたもの。上の比較表には入れておらず、取り込むかは今後判断する。Hallmark・UI/UX Pro Max・Taste Skill は出典に記載済み。
+X やユーザーから共有されたもの。上の比較表には入れておらず、取り込むかは今後判断する。Hallmark・UI/UX Pro Max・Taste Skill は出典に記載済み。
 
 ### スキル
 
@@ -99,6 +99,7 @@ X で紹介されていたもの。上の比較表には入れておらず、取
 - [tt-a1i/archify](https://github.com/tt-a1i/archify) — アイデアやコード構成をインタラクティブな図にする
 - [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) — URL から構造・スタイル・インタラクションを解析して再現
 - [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) — Google Stitch MCP と組み合わせる公式スキル(UI 生成、デザインシステム抽出)
+- [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) — Apple HIG を基準にアプリの UI/UX を監査・改善(Flutter、React Native、Tauri、Electron など)
 
 ### デザイン参考サイト
 
