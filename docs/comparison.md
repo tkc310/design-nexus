@@ -85,3 +85,25 @@ Qiita の「Claude Codeの役に立つフロントデザインのskills10選」(
 - [frontend-design vs impeccable vs ui-ux-pro-max(claudeskills.info)](https://claudeskills.info/blog/frontend-design-vs-impeccable-vs-ui-ux-pro-max/)
 - [Claude Codeの役に立つフロントデザインのskills10選(Qiita @kamome_susume)](https://qiita.com/kamome_susume/items/41300417840aa107472e)
 - [Claude Code /design skill 解説(WEEL)](https://weel.co.jp/media/tech/claude-code-design-skill/)
+
+## 参考(未比較)
+
+X で紹介されていたもの。上の比較表には入れておらず、取り込むかは今後判断する。Hallmark・UI/UX Pro Max・Taste Skill は出典に記載済み。
+
+### スキル
+
+- [oso95/scroll-world](https://github.com/oso95/scroll-world) — LP をカメラワーク付きの 3D スクロール体験にする
+- [jakubkrehel/skills](https://github.com/jakubkrehel/skills) — タイポグラフィ・余白・影・マイクロインタラクションなど UI の細部
+- [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) — アニメーション付き HTML スライド
+- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — 出版品質の図(HTML / SVG)
+- [tt-a1i/archify](https://github.com/tt-a1i/archify) — アイデアやコード構成をインタラクティブな図にする
+- [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) — URL から構造・スタイル・インタラクションを解析して再現
+- [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) — Google Stitch MCP と組み合わせる公式スキル(UI 生成、デザインシステム抽出)
+
+### デザイン参考サイト
+
+- [MotionSites](https://motionsites.ai) / [MotionSites Studio](https://studio.motionsites.ai) — 3D サイト用プロンプト集と、ブランド・文章・画像の AI カスタマイズ
+- [CTA Gallery](https://cta.gallery) — ボタン・料金プラン・登録セクションなど CTA の実例
+- [Fontshare](https://www.fontshare.com) — 商用無料フォント
+- [Footer Design](https://footer.design) — フッターの実例
+- [60fps](https://60fps.design) — アプリのマイクロインタラクション実例
